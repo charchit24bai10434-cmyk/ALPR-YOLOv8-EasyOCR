@@ -1,0 +1,34 @@
+# ============================================================
+# Google Colab GPU Setup (CUDA 11.8 compatible)
+# Run: !pip install -r requirements_colab.txt
+# ============================================================
+
+# PyTorch with CUDA 11.8
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.5.1+cu118
+torchvision==0.20.1+cu118
+torchaudio==2.5.1+cu118
+
+# Object Detection
+ultralytics==8.0.221
+
+# OCR
+easyocr==1.7.2
+
+# Image processing
+opencv-python-headless>=4.6.0
+Pillow>=9.0.0
+imutils>=0.5.4
+
+# Data & visualization
+numpy>=1.22.0
+pandas>=1.4.0
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Dataset
+roboflow>=1.0.0
+
+# Utilities
+tqdm>=4.64.0
+PyYAML>=6.0

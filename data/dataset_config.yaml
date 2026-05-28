@@ -1,0 +1,15 @@
+# Indian License Plate Dataset — YOLOv8 Format
+# Source: Roboflow (https://roboflow.com)
+# Project: indian-license-plate-5n0vn
+
+path: ./data/Indian-License-Plate-1  # Dataset root
+train: train/images
+val:   valid/images
+test:  test/images
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: LicensePlate
